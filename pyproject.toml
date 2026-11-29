@@ -9,11 +9,14 @@ dependencies = [
     "pyarrow>=17.0",
 ]
 
+[project.scripts]
+bookqa = "bookqa.cli:main"
+
 [project.optional-dependencies]
 # Local models on Apple Silicon (MPS) or CUDA. Not needed for tests.
 local = [
     "sentence-transformers>=3.3",
-    "transformers>=4.51",
+    "transformers>=4.56",
     "torch>=2.5",
 ]
 
